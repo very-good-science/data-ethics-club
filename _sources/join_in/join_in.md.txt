@@ -34,7 +34,11 @@ If you are in another timezone please [use a time/date converter like this one t
 
 Discussion material: [AI Writers Have a Consistent Stylometric Footprint, but AI Editors Do Not](https://arxiv.org/abs/2608.27855v1)
 
-Discussion prompts TBD!
+Discussion prompts:
+- **Q1**: How much and for what purposes do you use GenAI to write/edit text?
+- **Q2**: Do the findings of the paper surprise you? 
+- **Q3**: What are the consequences of the paper's findings on GenAI detection for academic assessment? 
+- **Bonus Question:** What change would you like to see on the basis of this piece? Who has the power to make that change?
 
 ## Past Meetings
 
